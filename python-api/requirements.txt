@@ -1,0 +1,15 @@
+# Core (always required)
+numpy>=1.24.0
+pypdf>=3.0.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# GPU acceleration (optional — install the version matching your CUDA)
+# cupy-cuda11x    # CUDA 11.x
+# cupy-cuda12x    # CUDA 12.x
+
+# Semantic embeddings (optional — better search quality, needs ~2GB RAM)
+# sentence-transformers>=2.2.0
+
+# pybind11 (only needed to compile the native CUDA extension)
+# pybind11>=2.11.0
